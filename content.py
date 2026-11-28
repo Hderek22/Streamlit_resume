@@ -15,8 +15,8 @@ SUMMARY = (
     "initiative, then built mobile web apps for store teams that helped reduce inventory $3M in "
     "four months and contributed to $1M+ in shrink reduction across ~30 units. Now runs a "
     "home-built organization of AI agents that turns weekly loss reports into store-level "
-    "analysis and ships app updates as pull requests, and is founding GemGrooves, a music "
-    "platform. Pairs store-level operating experience and financial discipline with hands-on "
+    "analysis and ships app updates as pull requests, including CHIRON, an AI endurance coach "
+    "with its own athlete app, and is founding GemGrooves, a music platform. Pairs store-level operating experience and financial discipline with hands-on "
     "Python, TypeScript, SQL, and Excel, and trains store teams to execute new processes and "
     "technology."
 )
@@ -157,8 +157,9 @@ SKILLS = [
     {
         "icon": "📱",
         "title": "Building software",
-        "items": ["Mobile web apps (iPhone + Android)", "React + TypeScript", "Python",
-                  "Serverless functions (Vercel)", "Automated tests & CI", "GitHub pull-request workflow",
+        "items": ["Mobile web apps (iPhone + Android)", "React + TypeScript", "Python", "FastAPI",
+                  "Serverless functions (Vercel)", "Push notifications (Web Push)",
+                  "Automated tests & CI", "GitHub pull-request workflow",
                   "Solidity (test networks)", "Process & tech rollouts"],
     },
     {
@@ -166,7 +167,7 @@ SKILLS = [
         "title": "AI agents",
         "items": ["Multi-agent systems", "Claude API & tool use", "Agent roles & chain of command",
                   "Audit logs & approval tiers", "Human-in-the-loop sign-off",
-                  "Agents that ship code by pull request"],
+                  "Safety rules enforced in code", "Agents that ship code by pull request"],
     },
     {
         "icon": "💵",
@@ -204,12 +205,29 @@ PROJECTS = [
         "status": "Running 24/7",
         "desc": "A multi-agent assistant built from scratch in Python with no agent frameworks, "
                 "running around the clock in the cloud and reachable by chat. It runs a company "
-                "of agents (COO, VP, seven directors, and a retail assistant) with a chain of "
-                "command, an append-only audit log, a pause switch, approval tiers, escalations "
-                "to me, and a release workflow that ends in my sign-off. Agents change code only "
-                "through pull requests I review. 230 automated tests.",
+                "of agents (COO, VP, seven directors, a retail assistant, and an endurance coach) "
+                "with a chain of command, an append-only audit log, a pause switch, approval "
+                "tiers, escalations to me, and a release workflow that ends in my sign-off. Agents "
+                "change code only through pull requests I review, checked by CI on every pull "
+                "request. 500+ automated tests.",
         "stack": ["Python", "Claude API", "Telegram", "Railway", "SQLite"],
         "link": GITHUB,
+    },
+    {
+        "name": "CHIRON AI Endurance Coach",
+        "year": "2026",
+        "status": "Live pilot",
+        "desc": "An AI coach for triathletes and runners inside HERMES, with a home-screen athlete "
+                "app. Workouts sync from Apple Health; athletes build a plan with CHIRON, check "
+                "in daily, chat with it, and plan races: tapers, a race-day plan with pacing and "
+                "cutoff checks, the race-day forecast, and a debrief after. Safety decisions are "
+                "plain code, not the model: warning signs pause training with fixed wording, and "
+                "every plan change passes a safety gate and a human review (a coach supervisor, "
+                "or the athlete in self-coached mode). Consent per data use, a view log, export "
+                "and delete; encrypted iPhone notifications (Web Push, written to the RFC); the "
+                "agent maintains its own app screens by pull request.",
+        "stack": ["Python", "Claude API", "FastAPI", "JavaScript", "Web Push", "SQLite", "Railway"],
+        "link": None,
     },
     {
         "name": "POLIS Procurement Assistant",
